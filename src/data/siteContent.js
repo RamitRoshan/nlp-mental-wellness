@@ -13,7 +13,7 @@ export const siteContent = {
     heading: "Unlock Your Peace and Reframe Your Life",
     subheading: "Expert NLP-based methods for managing anxiety, phobias, and personal growth.",
     cta: "Book Your Free 30-Minute Consultation",
-    image: "/placeholder.svg"
+    image: "/hero_image.png"
   },
   services: [
     {

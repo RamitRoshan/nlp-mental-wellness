@@ -23,18 +23,12 @@ const Navbar = () => {
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'bg-background shadow-md py-3' : 'bg-transparent py-5'}`}>
       <Container>
         <div className="flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white font-bold">
-              N
-            </div>
-            <div className="flex flex-col">
-              <span className="font-bold text-textDark text-sm tracking-wider leading-none">
-                NLP
-              </span>
-              <span className="font-bold text-textDark text-sm tracking-wider leading-none mt-1">
-                MENTAL WELLNESS
-              </span>
-            </div>
+          <div className="flex items-center">
+            <img 
+              src="/nlp_logo.png" 
+              alt="NLP Mental Wellness Logo" 
+              className="h-16 w-auto object-contain mix-blend-multiply" 
+            />
           </div>
 
           <nav className="hidden md:flex items-center gap-8">
